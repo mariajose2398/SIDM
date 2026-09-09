@@ -1213,6 +1213,7 @@ cosmic_veto: &cosmic_veto ##final set of histograms for slides and AN
   - "muon_muon_invmass"
   - "muon_muon_invmass_highRange"
   - "mulj_egmlj_invmass"
+  - "lj_lj_invmass"
 
 dyjet_study: &dyjet_study
   - "muon_muon_invmass"
@@ -1225,7 +1226,12 @@ dyjet_study: &dyjet_study
   - "photon_n"
   - "mu_lj_mass"
   - "egm_lj_mass"
-  - "lj_lj_invmass"
+  - "mu0_mu1_dphi_invMass"
+  - "mu_mu_dphi_invMass"
+  - "mu_mu_dphi"
+  - "mu_mu_inv_mass"
+  - "jets_n"
+  - "jets_pt"
 
 # corrections study (sidm/studies/corrections): the standard corrections, the
 # lepton-jet constituents they act on, and the jet corrections inside the
