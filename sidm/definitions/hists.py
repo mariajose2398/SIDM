@@ -7062,4 +7062,6 @@ hist_defs = {
         ],
         evt_mask=gen_pair_evt_mask,
     ),
+    "mu_lj_mass": obj_attr("mu_ljs", "mass", nbins=100, xmax=200),
+    "egm_lj_mass": obj_attr("egm_ljs", "mass", nbins=100, xmax=200),
 }
