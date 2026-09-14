@@ -1216,6 +1216,9 @@ cosmic_veto: &cosmic_veto ##final set of histograms for slides and AN
   - "lj_lj_invmass"
 
 dyjet_study: &dyjet_study
+  - "mu_lj_pfMu_max_trkNumPixelHits"
+  - "mu_lj_pfMu_min_trkNumPixelHits"
+  - "mu_lj_pfMu_min_trkNumTrkLayers"
   - "muon_muon_invmass"
   - "muon_muon_invmass_highRange"
   - "muon_n"
@@ -1244,6 +1247,7 @@ dyjet_study: &dyjet_study
   - "jet0_muLj0_dPhi"
   - "mu0_mu1_dphi"
   - "mu0_mu1_dR"
+  - "jet0_muLj0_dR"
 
 # corrections study (sidm/studies/corrections): the standard corrections, the
 # lepton-jet constituents they act on, and the jet corrections inside the
@@ -1360,4 +1364,3 @@ lj_pair_decay_planes_gen: &lj_pair_decay_planes_gen
   - "gen_pair_cosThetaA0_vs_cosThetaA1"
   - "genMu_AFrame_absCosTheta"
   - "genE_AFrame_absCosTheta"
->>>>>>> 21d3259b (added new histograms for DY jet study, corrected some histograms)
