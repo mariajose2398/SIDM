@@ -1284,7 +1284,7 @@ test: &test
   - "mu0_mu1_dR_vs_jet0_mu0_dR"
   - "mu0_mu1_dR_vs_jet0_mu1_dR"
   - "mu0_mu1_dR_vs_mu_lj_mass"
-
+  - "mu0_mu1_dR_vs_dimuon_mass"
 # corrections study (sidm/studies/corrections): the standard corrections, the
 # lepton-jet constituents they act on, and the jet corrections inside the
 # lepton-jet isolation. Needs the corrections on (SidmProcessor's default); run with
