@@ -1285,6 +1285,19 @@ test: &test
   - "mu0_mu1_dR_vs_jet0_mu1_dR"
   - "mu0_mu1_dR_vs_mu_lj_mass"
   - "mu0_mu1_dR_vs_dimuon_mass"
+signal_highPttest: &signal_highPttest
+  - "mu_lj_pfMu_max_trkNumPixelHits"
+  - "mu_lj_pfMu_min_trkNumPixelHits"
+  - "mu_lj_pfMu_min_trkNumTrkLayers"
+  - "mu_lj_muonN"
+  - "mu_lj_pfMu_n"
+  - "mu_lj_dsaMu_n"
+  - "mu_lj_pt"
+  - "mu_lj_muon_pt"
+  - "mu_lj_pfMuon_pt"
+  - "mu_lj_dsaMuon_pt"
+  - "mu_lj_eta_phi"
+
 # corrections study (sidm/studies/corrections): the standard corrections, the
 # lepton-jet constituents they act on, and the jet corrections inside the
 # lepton-jet isolation. Needs the corrections on (SidmProcessor's default); run with
@@ -1307,7 +1320,6 @@ corrections_objects: &corrections_objects
   - "lj_photon_eCorr"
   - "lj_electron_energy_variations"
   - "lj_photon_energy_variations"
-
 corrections_applicability: &corrections_applicability
   - "lj_pfMuon_absdxy_log"
   - "lj_pfMuon_pixelHits"
