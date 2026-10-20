@@ -1298,6 +1298,19 @@ signal_highPttest: &signal_highPttest
   - "mu_lj_pfMuon_pt"
   - "mu_lj_dsaMuon_pt"
   - "mu_lj_eta_phi"
+  - "muon_trkNumPixelHits"
+  - "muon_n"
+  - "electron_n"
+  - "dsaMuon_n"
+  - "photon_n"
+  - "jet_n"
+  - "jet_pt"
+  - "jet_eta_phi"
+  - "muon_eta_phi"
+  - "dsaMuon_eta_phi"
+  - "photon_eta_phi"
+  - "mu_lj_eta_phi"
+  - "egm_lj_eta_phi"
 
 # corrections study (sidm/studies/corrections): the standard corrections, the
 # lepton-jet constituents they act on, and the jet corrections inside the
