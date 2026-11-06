@@ -1330,6 +1330,10 @@ prompt_displaced: &prompt_displaced
   - "muon_eta_phi_pixelHits"
   - "muon_n"
   - "muon_muon_invmass"
+
+signal_plots: &signal_plots
+    - "muon_PixelHits_eta_phi_vs_genAs_toMu_Lxy_lowRange"
+
 # corrections study (sidm/studies/corrections): the standard corrections, the
 # lepton-jet constituents they act on, and the jet corrections inside the
 # lepton-jet isolation. Needs the corrections on (SidmProcessor's default); run with
