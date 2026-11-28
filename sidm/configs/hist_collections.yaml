@@ -674,6 +674,8 @@ muon_displacement: &muon_displacement
   - "leading_pf_mu_lj_pfMu_max_trkNumTrkLayers"
   - "leading_pf_dsa_mu_lj_pfMu_max_trkNumTrkLayers"
   - "leading_mu_lj_pf_muon_min_dxy"
+  - "mu_lj_pfMuon_min_dxy"
+  - "mu_lj_pfMuon_min_dxy_XXLowRange"
 
 electron_displacement: &electron_displacement
   - "egm_lj_electron_dxy_XXXLowRange"
@@ -694,6 +696,8 @@ electron_displacement: &electron_displacement
   - "leading_e_lj_electron_min_lostHits"
   - "leading_eg_lj_electron_min_lostHits"
   - "leading_egm_lj_electron_min_dxy"
+  - "egm_lj_electron_min_dxy_XLowRange"
+  - "egm_lj_electron_min_dxy_XXLowRange"
 
 lj_displacement: &lj_displacement
   - "mulj_egmlj_invmass"
