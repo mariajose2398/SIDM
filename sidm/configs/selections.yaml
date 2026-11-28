@@ -1134,7 +1134,7 @@ baseNoLj_A_mumu_matched_lj_highPT_iso: &baseNoLj_A_mumu_matched_lj_highPT_iso
       - "dR(A, LJ) < 0.4"
     mu_ljs:
       - *mu_lj_base
-      - "mu_lj_iso < 0.1"
+      - "mu_lj_iso < 0.3"
   evt_cuts:
     - *evt_baseNoLj
     - "genAs_toMu_matched_muLj"
@@ -1152,7 +1152,7 @@ baseNoLj_A_mumu_matched_lj_highPT_iso_disp: &baseNoLj_A_mumu_matched_lj_highPT_d
       - "dR(A, LJ) < 0.4"
     mu_ljs:
       - *mu_lj_base
-      - "mu_lj_iso < 0.1"
+      - "mu_lj_iso < 0.3"
       - "displaced"
   evt_cuts:
     - *evt_baseNoLj
