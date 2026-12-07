@@ -118,6 +118,7 @@ def plot_DataMC(histogram_list, channel_name,
     columns=  len(histogram_list)
     fig, axs = plt.subplots(2, columns,figsize=(15*columns, 15),
     gridspec_kw={"height_ratios": [3, 1],"hspace": 0.05,})
+    colors = ["#3f90da", "#ffa90e", "#bd1f01", "#94a4a2", "#832db6", "#a96b59", "#e76300", "#b9ac70", "#717581", "#92dadd"]
     for i, histogram_name in enumerate(histogram_list):
         print(histogram_name)
         if columns == 1:
@@ -143,6 +144,7 @@ def plot_DataMC(histogram_list, channel_name,
         data_hist=sum_data,
         stacked_components=[sum_bg_qcd, sum_bg_tt, sum_bg_dy, sum_bg_db],
         stacked_labels=["QCD", "TT","DY", "Diboson"],
+        stacked_colors=[colors[0], colors[1], colors[2], colors[3]],
         xlabel=sum_data.axes[0].label,
         ylabel="Events",
         data_w2method="poisson",
@@ -150,7 +152,10 @@ def plot_DataMC(histogram_list, channel_name,
         ax_main=ax_main,
         ax_comparison=ax_comp,
          )
-        hep.cms.label(data=True, lumi=lumi, ax=ax_main)
+        hep.cms.label("Work in progress", data=True, lumi=lumi, ax=ax_main)
+        # hep.cms.label("Preliminary", data=True, lumi=lumi, ax=ax_main)
+        # hep.cms.label("Private work (CMS data)", data=True, lumi=lumi, ax=ax_main)
+        # hep.cms.label(data=True, lumi=lumi, ax=ax_main)
         ax_main.set_yscale("log")
         if title:
             ax_main.legend(title=title)
@@ -238,6 +243,6 @@ def plot_fraction_great (signals, histogram_name, channel_name,
         else:
             plt.ylabel("Fraction of Events")
         plt.xlabel(histogram_name)
-        plt.ylim(0, 1.2)
+        # plt.ylim(0, 1.2)
         plt.legend(ncols =2)
         plt.savefig(f"Plots/fraction_{histogram_name}.png")
