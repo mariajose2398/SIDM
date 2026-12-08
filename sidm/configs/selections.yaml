@@ -2348,3 +2348,39 @@ cr_Zmumu_noLJ_noVeto_Zmu: &cr_Zmumu_noLJ_noVeto_Zmu
   evt_cuts:
     - *evt_baseNoLj
     - "86 <= inv(Mu_0, Mu_1) <= 96"
+
+dy_jets_quark: &dy_jets_quark
+  obj_cuts:
+    electrons:
+      - "pT > 10 GeV"
+      - "|eta| < 2.4"
+      - 'MVANonIsoWPL'
+    muons:
+      - "looseID"
+      - "pT > 5 GeV"
+      - "|eta| < 2.4"
+      - "noZ_parent"
+    photons:
+      - "pT > 20 GeV"
+      - "|eta| < 2.5"
+      - 'Custom Cutbased'
+      - "pixelSeed"
+      - 'Photon DR Veto 0p025'
+    dsaMuons:
+      - "pT > 10 GeV"
+      - "|eta| < 2.4"
+      - "displaced ID"
+      - "all" # cross-cleaning
+    jets:
+      - "looseID"
+      - "pT > 100 GeV"
+      - "dR(jets, mu) > 0.6"
+  postLj_obj_cuts:
+    ljs:
+      - *lj_base
+    mu_ljs:
+      - *mu_lj_base
+  evt_cuts:
+    - *evt_baseNoLj
+    # - "86 <= inv(Mu_0, Mu_1) <= 96"
+
