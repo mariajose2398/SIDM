@@ -1069,6 +1069,9 @@ number: &number
   - "N_back_to_back_dsa"
   - "N_parallel_dsa"
 
+egm_ljSpread_e: &egm_ljSpread_e
+  - "egm_lj_dxySpread_ele"
+  - "egm_lj_dzSpread_ele"
 mu_ljSpread_mu: &mu_ljSpread_mu
   - "mu_lj_vxSpread_mu"
   - "mu_lj_vySpread_mu"
