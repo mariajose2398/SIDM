@@ -7574,7 +7574,7 @@ hist_defs = {
     ),
     "muon_PixelHits_eta_phi_vs_genAs_toMu_Lxy_lowRange": h.Histogram(
     [
-        h.Axis(hist.axis.Regular(20, 0, 20, name="Lxy", label=r"$Z_d \to \mu\mu$ $L_{xy}$ (cm)"),
+        h.Axis(hist.axis.Regular(50, 0, 20, name="Lxy", label=r"$Z_d \to \mu\mu$ $L_{xy}$ (cm)"),
                lambda objs, mask: objs["genAs_toMu"][mask, 0].lxy * ak.ones_like(objs["muons"][mask].trkNumPixelHits)),
         h.Axis(hist.axis.Regular(60, -3, 3, name="muon_eta", label=r"$\eta(\mu)$"),
                lambda objs, mask: objs["muons"][mask].eta),
